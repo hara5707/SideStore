@@ -24,7 +24,7 @@ extension InstalledApp
         public static var freeAccountActiveAppsLimit: Int {
         return 10
     }
-
+}
 public protocol InstalledAppProtocol: Fetchable
 {
     var name: String { get }
